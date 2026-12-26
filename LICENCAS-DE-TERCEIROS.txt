@@ -1,0 +1,13 @@
+O Reuniões leva junto programas de outras pessoas, cada um com a sua licença.
+
+Nesta pasta: Python, CrispASR (motor dos modelos Cohere) e a fonte IBM Plex.
+Em python\Lib\site-packages, nas pastas que terminam em .dist-info: as bibliotecas do Python.
+
+O PyAV usa o FFmpeg 8.1.2 e as bibliotecas que ele chama, em python\Lib\site-packages\av.libs. São as compilações
+do projeto conda-forge, com o FFmpeg na variante LGPL (--disable-gpl), sem x264 nem x265. O texto de cada licença
+está em licencas\FFmpeg, e LISTA.txt mostra quais são LGPL. Esses arquivos .dll podem ser trocados por versões suas.
+O código e a receita de cada um estão em
+https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz e em https://github.com/conda-forge, no repositório NOME-feedstock.
+
+Os modelos de transcrição são baixados depois, pela tela de configuração, e não fazem parte deste pacote:
+Cohere Transcribe 2 (Apache 2.0) e Whisper large-v3-turbo (MIT), publicados no Hugging Face.
